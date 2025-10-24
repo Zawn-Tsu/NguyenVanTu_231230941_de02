@@ -1,0 +1,67 @@
+﻿@model NguyenVanTu_231230941_de02.Models.NvtCatalog
+
+@{
+    ViewData["Title"] = "Xóa sản phẩm";
+    Layout = "_NvtLayout";
+}
+
+<div class="container mt-4">
+    <h2 class="text-center text-danger mb-4">🗑️ XÁC NHẬN XÓA SẢN PHẨM</h2>
+
+    <div class="card border-danger shadow-lg">
+        <div class="card-body">
+            <div class="alert alert-warning text-center fw-bold mb-4">
+                Bạn có chắc chắn muốn xóa sản phẩm này không?
+                <br /><span class="text-danger">Thao tác này không thể hoàn tác!</span>
+            </div>
+
+            <dl class="row">
+                <dt class="col-sm-3 fw-bold">Tên sản phẩm:</dt>
+                <dd class="col-sm-9">@Model.hvtCateName</dd>
+
+                <dt class="col-sm-3 fw-bold">Giá:</dt>
+                <dd class="col-sm-9 text-danger">@Model.hvtCatePrice.ToString("N0") ₫</dd>
+
+                <dt class="col-sm-3 fw-bold">Số lượng:</dt>
+                <dd class="col-sm-9">@Model.hvtCateQty</dd>
+
+                <dt class="col-sm-3 fw-bold">Ảnh:</dt>
+                <dd class="col-sm-9">
+                    @if (!string.IsNullOrEmpty(Model.hvtPicture))
+                    {
+                        <img src="@Model.hvtPicture" alt="Ảnh sản phẩm"
+                             class="img-thumbnail rounded-3"
+                             style="max-height:150px; object-fit:cover;" />
+                    }
+                    else
+                    {
+                        <span class="text-muted fst-italic">Chưa có ảnh</span>
+                    }
+                </dd>
+
+                <dt class="col-sm-3 fw-bold">Trạng thái:</dt>
+                <dd class="col-sm-9">
+                    @if (Model.hvtCateActive)
+                    {
+                        <span class="badge bg-success">Active</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-secondary">Non-Active</span>
+                    }
+                </dd>
+            </dl>
+
+            <form asp-action="nvtDelete" method="post" class="text-center mt-4">
+                <input type="hidden" asp-for="hvtId" />
+
+                <button type="submit" class="btn btn-danger px-4">
+                    ❌ Xóa ngay
+                </button>
+                <a asp-action="nvtIndex" class="btn btn-secondary px-4 ms-3">
+                    ← Quay lại
+                </a>
+            </form>
+        </div>
+    </div>
+</div>

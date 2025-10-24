@@ -1,0 +1,77 @@
+﻿@model IEnumerable<NguyenVanTu_231230941_de02.Models.NvtCatalog>
+
+@{
+    ViewData["Title"] = "Danh sách sản phẩm";
+    Layout = "_NvtLayout";
+
+    // Tính tổng tiền
+    decimal tongTien = 0;
+    foreach (var item in Model)
+    {
+        tongTien += (item.hvtCatePrice * item.hvtCateQty);
+    }
+}
+
+<div class="container mt-4">
+    <h2 class="text-center text-primary mb-4">📋 DANH SÁCH SẢN PHẨM HvtCatalog</h2>
+
+    <p class="text-end mb-3">
+        <a class="btn btn-success" asp-action="nvtCreate">➕ Thêm mới sản phẩm</a>
+    </p>
+
+    <table class="table table-bordered table-hover text-center align-middle">
+        <thead class="table-dark">
+            <tr>
+                <th>Tên sản phẩm</th>
+                <th>Giá (VNĐ)</th>
+                <th>Số lượng</th>
+                <th>Thành tiền</th>
+                <th>Ảnh</th>
+                <th>Trạng thái</th>
+                <th>Thao tác</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.hvtCateName</td>
+                    <td>@(item.hvtCatePrice.ToString("N0")) ₫</td>
+                    <td>@item.hvtCateQty</td>
+                    <td class="fw-bold text-danger">@((item.hvtCatePrice * item.hvtCateQty).ToString("N0")) ₫</td>
+                    <td>
+                        @if (!string.IsNullOrEmpty(item.hvtPicture))
+                        {
+                            <img src="@Url.Content(item.hvtPicture)" alt="Ảnh"
+                                 class="img-thumbnail" style="width:70px; height:70px; object-fit:cover;" />
+                        }
+                        else
+                        {
+                            <span class="text-muted fst-italic">Không có ảnh</span>
+                        }
+                    </td>
+                    <td>
+                        @if (item.hvtCateActive)
+                        {
+                            <span class="badge bg-success">Active</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-secondary">Non-Active</span>
+                        }
+                    </td>
+                    <td>
+                        <a class="btn btn-info btn-sm" asp-action="nvtDetails" asp-route-id="@item.hvtId">👁 Xem</a>
+                        <a class="btn btn-warning btn-sm" asp-action="nvtEdit" asp-route-id="@item.hvtId">✏️ Sửa</a>
+                        <a class="btn btn-danger btn-sm" asp-action="nvtDelete" asp-route-id="@item.hvtId">🗑 Xóa</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <!-- Tổng tiền -->
+    <div class="text-end mt-3">
+        <h5 class="fw-bold text-danger">💰 Tổng tiền: @tongTien.ToString("N0") ₫</h5>
+    </div>
+</div>

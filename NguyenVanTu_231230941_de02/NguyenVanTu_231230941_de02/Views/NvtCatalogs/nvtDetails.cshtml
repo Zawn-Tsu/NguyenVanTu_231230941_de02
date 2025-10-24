@@ -1,0 +1,64 @@
+﻿@model NguyenVanTu_231230941_de02.Models.NvtCatalog
+
+@{
+    ViewData["Title"] = "Chi tiết sản phẩm";
+    Layout = "_NvtLayout";
+}
+
+<div class="container mt-4">
+    <h2 class="text-center text-primary mb-4">📦 THÔNG TIN CHI TIẾT SẢN PHẨM</h2>
+
+    <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-body">
+            <div class="row mb-3">
+                <div class="col-md-4 text-center">
+                    @if (!string.IsNullOrEmpty(Model.hvtPicture))
+                    {
+                        <img src="@Model.hvtPicture"
+                             alt="Ảnh sản phẩm"
+                             class="img-thumbnail rounded-3"
+                             style="max-width: 250px; max-height: 250px; object-fit: cover;" />
+                    }
+                    else
+                    {
+                        <div class="text-muted fst-italic">Chưa có ảnh</div>
+                    }
+                </div>
+
+                <div class="col-md-8">
+                    <dl class="row">
+                        <dt class="col-sm-4 fw-bold">Tên sản phẩm:</dt>
+                        <dd class="col-sm-8">@Model.hvtCateName</dd>
+
+                        <dt class="col-sm-4 fw-bold">Giá:</dt>
+                        <dd class="col-sm-8 text-danger fw-semibold">@Model.hvtCatePrice.ToString("N0") ₫</dd>
+
+                        <dt class="col-sm-4 fw-bold">Số lượng:</dt>
+                        <dd class="col-sm-8">@Model.hvtCateQty</dd>
+
+                        <dt class="col-sm-4 fw-bold">Trạng thái:</dt>
+                        <dd class="col-sm-8">
+                            @if (Model.hvtCateActive)
+                            {
+                                <span class="badge bg-success">Active</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary">Non-Active</span>
+                            }
+                        </dd>
+                    </dl>
+                </div>
+            </div>
+
+            <div class="d-flex justify-content-between mt-4">
+                <a asp-action="nvtIndex" class="btn btn-outline-secondary">
+                    ← Quay lại danh sách
+                </a>
+                <a asp-action="nvtEdit" asp-route-id="@Model.hvtId" class="btn btn-primary">
+                    ✏️ Chỉnh sửa
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

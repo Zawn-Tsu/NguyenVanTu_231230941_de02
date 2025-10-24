@@ -1,0 +1,85 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = NguyenVanTu_231230941_de02
+build_property.RootNamespace = NguyenVanTu_231230941_de02
+build_property.ProjectDir = D:\ki 5\NguyenVanTu_231230941_de02\NguyenVanTu_231230941_de02\NguyenVanTu_231230941_de02\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\ki 5\NguyenVanTu_231230941_de02\NguyenVanTu_231230941_de02\NguyenVanTu_231230941_de02
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/ki 5/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/Views/NvtCatalogs/nvtCreate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTnZ0Q2F0YWxvZ3NcbnZ0Q3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ki 5/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/Views/NvtCatalogs/nvtDelete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTnZ0Q2F0YWxvZ3NcbnZ0RGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ki 5/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/Views/NvtCatalogs/nvtDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTnZ0Q2F0YWxvZ3NcbnZ0RGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ki 5/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/Views/NvtCatalogs/nvtEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTnZ0Q2F0YWxvZ3NcbnZ0RWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ki 5/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/Views/NvtCatalogs/nvtIndex.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTnZ0Q2F0YWxvZ3NcbnZ0SW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ki 5/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/Views/nvtHome/nvtAbout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcbnZ0SG9tZVxudnRBYm91dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ki 5/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/Views/nvtHome/nvtIndex.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcbnZ0SG9tZVxudnRJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ki 5/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/Views/nvtHome/nvtPrivacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcbnZ0SG9tZVxudnRQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ki 5/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/Views/nvtHome/View.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcbnZ0SG9tZVxWaWV3LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ki 5/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ki 5/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ki 5/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ki 5/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ki 5/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/NguyenVanTu_231230941_de02/Views/Shared/_NvtLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9OdnRMYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-zjoir8te1k
