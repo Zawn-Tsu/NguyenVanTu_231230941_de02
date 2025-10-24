@@ -260,3 +260,4 @@ D:\ki 5\NguyenVanTu_231230941_de02\NguyenVanTu_231230941_de02\NguyenVanTu_231230
 D:\ki 5\NguyenVanTu_231230941_de02\NguyenVanTu_231230941_de02\NguyenVanTu_231230941_de02\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll
 D:\ki 5\NguyenVanTu_231230941_de02\NguyenVanTu_231230941_de02\NguyenVanTu_231230941_de02\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Security.Cryptography.ProtectedData.dll
 D:\ki 5\NguyenVanTu_231230941_de02\NguyenVanTu_231230941_de02\NguyenVanTu_231230941_de02\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
+D:\ki 5\NguyenVanTu_231230941_de02\NguyenVanTu_231230941_de02\NguyenVanTu_231230941_de02\obj\Debug\net8.0\NguyenVanTu_231230941_de02.sourcelink.json
